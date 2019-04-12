@@ -1,3 +1,3 @@
-[![Wumpfetch](./img/logo.svg)](https://github.com/PassTheWessel/wumpfetch/wiki)
+[![Wumpfetch](./img/banner.svg)](https://github.com/PassTheWessel/wumpfetch/wiki)
 
-  * [Basic Usage](./basic_usage)
+  * [Basic Usage]("./Basic Usage")
