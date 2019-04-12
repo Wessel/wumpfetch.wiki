@@ -1,1 +1,19 @@
 Welcome to the wumpfetch wiki!
+
+## Projects using Wumpfetch
+
+> If you want your own project listed, either create a pull request or an issue with the following content:
+> * Project name
+> * a **short** description of your package
+> 
+> Also add the following if your project is a package/module/library:
+> * NPM link (🔩)
+> * Packagephobia link (⚖)
+> * GitHub repository link (📂)
+> * *Optional*: A website link (👾)
+
+| Project Name | Short description | Links
+|----------|----------|:-------------:
+| boats.js | The official discord.boats API wrapper for NodeJS | [🔩](https://npmjs.com/package/boats.js) [⚖](https://packagephobia.now.sh/result?p=boats.js) [📂](https://github.com/DiscordBoats/boats.js) [👾](https://boats.js.org/?referrer=wumpfetch)
+| qtradio.js | API wrapper for qtradio.moe made in JavaScript | [🔩](https://npmjs.com/package/qtradio.js) [⚖](https://packagephobia.now.sh/result?p=qtradio.js) [📂](https://github.com/auguwu/qtradio.js) [👾](https://qtradio.moe/?referrer=wumpfetch)
+| cafebot.js | CafeBot.xyz API Wrapper made in JS  | [🔩](https://npmjs.com/package/cafebot.js) [⚖](https://packagephobia.now.sh/result?p=cafebot.js) [📂](https://github.com/DopeDealers/cafebot.js) [👾](https://cafebot.xyz/?referrer=wumpfetch)
