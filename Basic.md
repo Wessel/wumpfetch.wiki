@@ -8,7 +8,7 @@ You can createa  request by [Chaining](./Chaining..md) methods or by passing an 
 
 ```js
 const wumpfetch = require('wumpfetch'); // Declare wumpfetch
-const req = await wumpfetch('https://postboi.com/wumpJson', { chaining: false }); // Create a request with chaining disabled to `https://postboi.com/wumpJson`
+const req = await wumpfetch('https://postboi.com/wumpJson', { chaining: false }); // Create a request with chaining disabled to automatically send it to `https://postboi.com/wumpJson`
 console.log(req.parse()); // => { package: 'wumpfetch' }
 ```
 
