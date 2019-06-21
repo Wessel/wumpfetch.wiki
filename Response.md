@@ -16,7 +16,7 @@ Whenever you finish off your request by sending it, the server will (after some 
 Parse the incoming `body` from the server.
 
 ```js
-const req = await wumpfetch('https://postboi.com/wumpJson').send(); // Create the GET request (asynchronously) and send it
+const req = await wumpfetch('https://httpbin.org/wumpJson').send(); // Create the GET request (asynchronously) and send it
 const res = req.parse(); // => { package: 'wumpfetch' }
 ```
 
@@ -24,7 +24,7 @@ const res = req.parse(); // => { package: 'wumpfetch' }
 Parse the incoming `body` from the server as an `Object`.
 
 ```js
-const req = await wumpfetch('https://postboi.com/wumpJson').send(); // Create the GET request (asynchronously) and send it
+const req = await wumpfetch('https://httpbin.org/wumpJson').send(); // Create the GET request (asynchronously) and send it
 const res = req.json(); // => { package: 'wumpfetch' }
 ```
 
@@ -32,7 +32,7 @@ const res = req.json(); // => { package: 'wumpfetch' }
 Parse the incoming `body` from the server as a `String`.
 
 ```js
-const req = await wumpfetch('https://postboi.com/wumpText').send(); // Create the GET request (asynchronously) and send it
+const req = await wumpfetch('https://httpbin.org/wumpText').send(); // Create the GET request (asynchronously) and send it
 const res = req.text(); // => 'Wumpfetch!'
 ```
 
@@ -40,6 +40,6 @@ const res = req.text(); // => 'Wumpfetch!'
 Parse the incoming `body` from the server as a `Buffer`.
 
 ```js
-const req = await wumpfetch('https://postboi.com/wumpText').send(); // Create the GET request (asynchronously) and send it
+const req = await wumpfetch('https://httpbin.org/wumpText').send(); // Create the GET request (asynchronously) and send it
 const res = req.buffer(); // => <Buffer 77 75 6d 70 66 65 74 63 68 21>
 ```

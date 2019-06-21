@@ -24,7 +24,7 @@ You can pass an object in 2 diffrent ways, the first way is by replacing `URL`.
 
 ```js
   await wumpfetch({
-    'url': 'https://postboi.com/',
+    'url': 'https://httpbin.org/',
     ...WumpOptions
   });
 ```
@@ -32,5 +32,5 @@ You can pass an object in 2 diffrent ways, the first way is by replacing `URL`.
 The second way is by replacing `method`
 
 ```js
-  await wumpfetch('https://postboi.com/', { ...WumpOptions });
+  await wumpfetch('https://httpbin.org/', { ...WumpOptions });
 ```
