@@ -20,3 +20,4 @@ You can support the development of Wumpfetch on [patreon](https://patreon.com/we
 | qtradio.js | API wrapper for qtradio.moe made in JavaScript | [🔩](https://npmjs.com/package/qtradio.js) [⚖](https://packagephobia.now.sh/result?p=qtradio.js) [📂](https://github.com/auguwu/qtradio.js) [👾](https://qtradio.moe/?referrer=wumpfetch)
 | cafebot.js | CafeBot.xyz API Wrapper made in JavaScript  | [🔩](https://npmjs.com/package/cafebot.js) [⚖](https://packagephobia.now.sh/result?p=cafebot.js) [📂](https://github.com/DopeDealers/cafebot.js) [👾](https://cafebot.xyz/?referrer=wumpfetch)
 | Temes Cache Server | JavaScript cache server for internal use | [📂](https://github.com/temesdev/cache-server)
+| Nino | A Discord bot originally made for Discord's hackweek in TS | [📂](https://github.com/auguwu/nino)
